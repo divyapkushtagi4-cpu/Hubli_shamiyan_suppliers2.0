@@ -1,0 +1,33 @@
+# Dependencies & local portable runtime
+node_modules/
+nodejs/
+
+# Local backups & Windows launcher scripts
+backup-before-modifications/
+*.bat
+
+# Non-web documents & unused root media duplicates (root only)
+/*.pdf
+/*.pptx
+/*.docx
+/*.txt
+/arial_vd.mp4
+/Artboard 1@100x-100.jpg.jpeg
+/c1.jpeg
+/celebrate.jpeg
+/Corporate Event Management Services for Conferences, Exhibitions and Business Events.jpg
+/dron_shot.mp4
+/flower.jpg
+/front page vdo.mp4
+/front_page.mp4
+/front_page_edited.mp4
+/GSR.PNG
+/gsr2.PNG
+/Home-Page.jpg
+/i*.jpeg
+/img*.jpeg
+/l.mp4
+/LOGO hubli Shyaminyan-1.png
+/logo v.mp4
+/v*.mp4
+/Web-Banner.jpg.jpeg

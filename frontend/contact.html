@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — Hubli Shamiyana Suppliers</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo-wrap">
+        <img src="assets/logo/logo.png" alt="Hubli Shamiyana Suppliers — Since 1988" class="brand-logo">
+      </a>
+      <button class="mobile-toggle" aria-label="Toggle navigation">☰</button>
+      <nav class="main-nav">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="videos.html">Videos</a></li>
+          <li><a href="testimonials.html">Testimonials</a></li>
+          <li><a href="contact.html" class="active">Contact Us</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="#enquiry-section" class="btn btn-primary btn-sm">Enquire Now</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- BANNER -->
+  <section class="page-header-banner">
+    <h1>Contact Us</h1>
+    <p>We would love to hear about your next celebration. Reach out to our team in Hubballi for queries, site inspections, and quotes.</p>
+  </section>
+
+  <!-- CONTACT INFO CARDS (Matching Page 10 of PDF: 4 Warm Cream Cards with numbered badges) -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="contact-info-grid">
+
+        <!-- 1. OUR OFFICE -->
+        <div class="contact-info-card reveal-on-scroll">
+          <div class="contact-num-badge">1</div>
+          <h4>Our Office</h4>
+          <p>
+            Opp. Shri Srinivas Garden, Kusugal Road, Keshwapur, Hubballi, Karnataka &ndash; 580023
+          </p>
+        </div>
+
+        <!-- 2. GENERAL ENQUIRIES -->
+        <div class="contact-info-card reveal-on-scroll">
+          <div class="contact-num-badge">2</div>
+          <h4>General Enquiries</h4>
+          <p>
+            <a href="mailto:hublishamiyana@gmail.com">hublishamiyana@gmail.com</a>
+          </p>
+          <p style="margin-top: 0.4rem; font-size: 0.85rem; color: #777;">Drop us an email anytime</p>
+        </div>
+
+        <!-- 3. CALL US -->
+        <div class="contact-info-card reveal-on-scroll">
+          <div class="contact-num-badge">3</div>
+          <h4>Call Us</h4>
+          <p>
+            <a href="tel:+919845250550"><strong>+91 98452 50550</strong></a><br>
+            <a href="tel:+919448112345">+91 94481 12345</a>
+          </p>
+          <p style="margin-top: 0.4rem;">
+            <a href="https://wa.me/919845250550" target="_blank" style="color: #25D366; font-weight: 700;">&#128172; WhatsApp Chat</a>
+          </p>
+        </div>
+
+        <!-- 4. TIMINGS -->
+        <div class="contact-info-card reveal-on-scroll">
+          <div class="contact-num-badge">4</div>
+          <h4>Our Timings</h4>
+          <p>
+            Monday &ndash; Saturday<br>
+            <strong>9:00 AM &ndash; 8:30 PM</strong>
+          </p>
+          <p style="margin-top: 0.4rem; font-size: 0.85rem; color: #777;">Sunday: By Appointment</p>
+        </div>
+
+      </div>
+
+      <!-- ENQUIRY FORM (Matching Page 10 Bottom Layout) -->
+      <div class="enquiry-form-wrap" id="enquiry-section">
+        <h2 class="form-title">Send an Enquiry</h2>
+
+        <!-- Alert messages -->
+        <div id="form-alert" class="form-status-alert"></div>
+
+        <form id="enquiry-form">
+          <div class="form-grid-3">
+            <div class="form-group">
+              <label for="name">Your Name *</label>
+              <input type="text" id="name" name="name" class="form-control" placeholder="Full Name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" class="form-control" placeholder="name@domain.com">
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone / Mobile *</label>
+              <input type="tel" id="phone" name="phone" class="form-control" placeholder="10-digit Mobile Number" required>
+            </div>
+          </div>
+
+          <div class="form-grid-3">
+            <div class="form-group">
+              <label for="eventType">Event Type</label>
+              <select id="eventType" name="eventType" class="form-control">
+                <option value="Wedding">Wedding / Reception</option>
+                <option value="Government Function">Government Function / Rally</option>
+                <option value="Corporate Conclave">Corporate / Medical Conference</option>
+                <option value="Exhibition">Exhibition / Trade Fair</option>
+                <option value="Private Celebration">Birthday / Anniversary / Party</option>
+                <option value="Infrastructure Only">Shamiyana / Truss Only</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="eventDate">Expected Event Date</label>
+              <input type="date" id="eventDate" name="eventDate" class="form-control">
+            </div>
+            <div class="form-group">
+              <label for="guests">Estimated Guest Count</label>
+              <input type="text" id="guests" name="guests" class="form-control" placeholder="e.g. 500, 2000, 10000">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="eventLocation">Event Location / Venue</label>
+            <input type="text" id="eventLocation" name="eventLocation" class="form-control" placeholder="e.g. Hubballi, Dharwad, Hospet, Belagavi">
+          </div>
+
+          <div class="form-group">
+            <label for="message">Your Requirements & Message *</label>
+            <textarea id="message" name="message" class="form-control" placeholder="Please describe required shamiyana size, mandap décor, seating, stage size, or lighting needs..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.1rem; padding: 1rem;">
+            Submit Enquiry &rarr;
+          </button>
+        </form>
+      </div>
+
+      <!-- GOOGLE MAPS SECTION (Actual Hubli Shamiyana Location) -->
+      <div class="map-section">
+        <iframe
+          class="map-embed-frame"
+          src="https://maps.google.com/maps?q=Hubli+Shamiyana+Suppliers,+Kusugal+Road,+Keshwapur,+Hubballi,+Karnataka+580023&t=&z=15&ie=UTF8&iwloc=&output=embed"
+          allowfullscreen=""
+          loading="lazy"
+          title="Hubli Shamiyana Suppliers Google Maps Location">
+        </iframe>
+      </div>
+
+      <div style="text-align: center; margin-top: 1.5rem;">
+        <a href="https://maps.google.com/?q=Hubli+Shamiyana+Suppliers,+Kusugal+Road,+Keshwapur,+Hubballi,+Karnataka+580023" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+          &#128506; Open in Google Maps &amp; Get Directions
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-col-brand">
+        <img src="assets/logo/logo.png" alt="Hubli Shamiyana Suppliers" class="footer-logo">
+        <p>Hubli Shamiyana Suppliers — Serving Karnataka with excellence and dedication since 1988.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="videos.html">Videos</a></li>
+          <li><a href="testimonials.html">Testimonials</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <p style="color:#BBB; font-size:0.9rem;">Opp. Shri Srinivas Garden, Kusugal Road, Keshwapur, Hubballi &ndash; 580023</p>
+        <p style="color:#BBB; font-size:0.9rem; margin-top:0.5rem;">Phone: +91 98452 50550 / +91 94481 12345</p>
+      </div>
+      <div class="footer-col">
+        <h4>Instagram</h4>
+        <p style="color:#BBB; font-size:0.9rem;">Follow us for daily project updates:</p>
+        <a href="https://www.instagram.com/hubli_shamiyana_/" target="_blank" style="color:var(--golden-yellow); font-weight:700; display:inline-block; margin-top:0.5rem;">@hubli_shamiyana_</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>&copy; <span id="current-year"></span> Hubli Shamiyana Suppliers. (Since 1988)</div>
+      <div><a href="admin.html">Admin Portal</a></div>
+    </div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
